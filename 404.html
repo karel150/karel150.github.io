@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<title>Lehte ei leitud</title>
+<meta name="robots" content="noindex">
+<script>
+  // Vanad MKMgraafikud aadressid (ka sügavamad lingid) suunatakse organisatsiooni lehele.
+  (function () {
+    var vana = "/MKMgraafikud";
+    var p = location.pathname;
+    if (p === vana || p.indexOf(vana + "/") === 0) {
+      location.replace("https://mkm-ee.github.io" + p + location.search + location.hash);
+    }
+  })();
+</script>
+</head>
+<body>
+<p>Lehte ei leitud. MKM graafikud asuvad aadressil
+<a href="https://mkm-ee.github.io/MKMgraafikud/">mkm-ee.github.io/MKMgraafikud</a>.</p>
+</body>
+</html>
